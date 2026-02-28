@@ -1,0 +1,173 @@
+:root {
+    --black-clr: #000;
+    --primary-clr: #f4f4f4;
+    --secondary-clr: #1a1a1a;
+
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI';
+    background-color: var(--black-clr);
+}
+
+/* Nav Section Code */
+
+nav {
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    border-bottom: 0.95px solid white;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: var(--primary-clr);
+    background-color: var(--secondary-clr);
+}
+
+/* Section Code */
+
+main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+section {
+    height: 100%;
+    padding: 15px 30px;
+    flex-grow: 1;
+    gap: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.task-column {
+    flex-grow: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: all 0.7s cubic-bezier(0.075, 0.82, 0.165, 1);
+    background-color: var(--secondary-clr);
+    border-radius: 8px;
+}
+
+.task-column.hover-over {
+    border: 2px dashed gray;
+    scale: 1.02;
+}
+
+section .task-column .heading {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    display: flex;
+    gap: 10px;
+}
+
+.task {
+    background-color: #2a2a2a;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+    cursor: grabbing;
+    color: white;
+    border-radius: 4px;
+}
+
+.task button {
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    color: white;
+    align-self: flex-end;
+    background-color: #EF4343;
+}
+
+
+/* Modal Section Code */
+
+.modal {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    top: 0;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(61, 61, 61, 0.1414);
+    backdrop-filter: blur(5px);
+}
+
+.center {
+
+    background-color: var(--black-clr);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+
+}
+
+.center input,
+.center textarea,
+.center select {
+    background-color: var(--secondary-clr);
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    resize: none;
+    overflow: hidden;
+}
+
+.center button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 10px;
+    color: var(--primary-clr);
+    background-color: var(--black-clr);
+    background-color: var(--secondary-clr);
+    width: fit-content;
+    padding: 1rem 1.2rem;
+    align-self: center;
+}
+
+/*  */
